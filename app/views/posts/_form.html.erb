@@ -19,7 +19,7 @@
   <div>
     <%= form.label :content, style: "display: block" %>
     <%= form.rich_text_area :content do %>
-      <lexxy-prompt trigger="@" name="mention">
+      <lexxy-prompt trigger="@" src="<%= people_path %>" name="mention" remote-filtering>
         <%= render partial: "people/prompt_item", collection: Person.all, as: :person %>
       </lexxy-prompt>
     <% end %>
