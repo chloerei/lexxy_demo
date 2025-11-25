@@ -7,3 +7,28 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+
+names = [
+  "David Heinemeier Hansson",
+  "Yukihiro Matsumoto",
+  "Aaron Patterson",
+  "José Valim",
+  "Sandi Metz",
+  "Avdi Grimm",
+  "Katrina Owen",
+  "Sarah Mei",
+  "Xavier Noria",
+  "Eileen Uchitelle",
+  "Tenderlove",
+  "Obie Fernandez",
+  "Mike Perham",
+  "Piotr Solnica",
+  "Steve Klabnik",
+  "Justin Searls",
+  "Pat Shaughnessy",
+  "Jim Weirich"
+]
+
+names.each do |name|
+  Person.find_or_create_by!(name: name)
+end

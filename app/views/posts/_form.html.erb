@@ -18,7 +18,11 @@
 
   <div>
     <%= form.label :content, style: "display: block" %>
-    <%= form.rich_textarea :content %>
+    <%= form.rich_text_area :content do %>
+      <lexxy-prompt trigger="@" name="mention">
+        <%= render partial: "people/prompt_item", collection: Person.all, as: :person %>
+      </lexxy-prompt>
+    <% end %>
   </div>
 
   <div>
