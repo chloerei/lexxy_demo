@@ -8,3 +8,14 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.mention {
+  background-color: #e0f7fa;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
